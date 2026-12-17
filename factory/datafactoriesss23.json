@@ -1,0 +1,16 @@
+{
+	"name": "datafactoriesss23",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "eastasia",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "e5f42845-5370-425c-a4b4-5de9185ce0f3",
+		"tenantId": "66538905-8ec1-4d91-b22c-beb4767743d0"
+	}
+}
